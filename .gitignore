@@ -1,0 +1,28 @@
+# 生成的媒体与资产不进仓库
+*.webp
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.mp3
+*.wav
+*.mp4
+images/
+audio/
+backups/
+*.tar.gz
+*.zip
+
+# 密钥与凭证
+.env
+.env.*
+*secret*
+*credential*
+*.pem
+*.key
+id_rsa*
+
+# 系统与编辑器
+.DS_Store
+__pycache__/
+*.pyc
