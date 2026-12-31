@@ -1,28 +1,34 @@
-# 生成的媒体与资产不进仓库
-*.webp
-*.png
-*.jpg
-*.jpeg
-*.gif
-*.mp3
-*.wav
-*.mp4
-images/
-audio/
-backups/
-*.tar.gz
-*.zip
-
-# 密钥与凭证
+# Local environments, settings and credentials
 .env
 .env.*
-*secret*
-*credential*
+!.env.example
+.venv/
+venv/
 *.pem
 *.key
-id_rsa*
+*.p12
+*.pfx
+credentials.json
+secrets.json
+id_rsa
+id_ed25519
 
-# 系统与编辑器
+# Working material and local exports
+/.work/
+/private/
+/inputs/
+/outputs/
+/backups/
+work-*/
+*.mp4.review/
+*.zip
+*.tar.gz
+
+# Local tooling
 .DS_Store
+Thumbs.db
 __pycache__/
-*.pyc
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+node_modules/
